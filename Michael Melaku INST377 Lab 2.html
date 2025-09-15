@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 2 Form</title>
+
+  <!-- 
+    INST377 - Lab
+    Name: Michael Melaku
+    Page 1: Contact Form
+  -->
+
+  <style>
+    /* Page background and default font */
+    body {
+      background-color: lightblue;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Add spacing between form fields */
+    div {
+      margin-bottom: 10px;
+    }
+
+    /* Style labels */
+    label {
+      font-size: 18px;
+    }
+
+    /* Style input fields */
+    input[type="text"],
+    input[type="email"] {
+      padding: 5px;
+      font-size: 16px;
+    }
+
+    /* Style the submit button */
+    input[type="submit"] {
+      margin-top: 10px;
+      padding: 8px 15px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background-color: white;
+      cursor: pointer;
+    }
+
+    /* Change button color when hovered */
+    input[type="submit"]:hover {
+      background-color: lightgreen;
+    }
+  </style>
+</head>
+<body>
+  <!-- Page Title -->
+  <h1>Contact Form</h1>
+
+  <!-- Contact Form -->
+  <form action="thankyou.html" method="get">
+    <div>
+      <label for="name">Name (required):</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+    <div>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email">
+    </div>
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You</title>
+
+  <!-- 
+    INST377 - Lab
+    Name: Michael Melaku
+    Page 2: Thank You Page
+  -->
+
+  <style>
+    /* Page background and text alignment */
+    body {
+      background-color: lightyellow;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+
+    /* Style the thank you image */
+    img {
+      width: 50%;
+      max-width: 400px;
+      display: block;
+      margin: 20px auto;
+    }
+  </style>
+</head>
+<body>
+  <!-- Thank You Message -->
+  <h1>Thank You!</h1>
+  <p>Your submission has been received.</p>
+
+  <!-- Thank You Image -->
+  <img src="https://pngtree.com/freepng/thank-you-text-decorated-by-floral-ornaments_8538603.html" alt="Thank you image">
+</body>
+</html>
